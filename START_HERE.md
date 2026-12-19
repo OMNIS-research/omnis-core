@@ -12,7 +12,7 @@ OMNIS is an independent, open initiative for people who want to learn, investiga
 2. Read the [contribution guidelines](CONTRIBUTING.md) and [participation framework](MEMBERSHIP.md).
 3. Browse the [research projects repository](https://github.com/OMNIS-research/omnis-projects).
 4. Read a project's overview before commenting or taking a task.
-5. Introduce your interests in a public GitHub discussion or contribute to a clearly scoped issue.
+5. Introduce your interests in a public GitHub issue or contribute to a clearly scoped task. Use Discussions only if they are enabled in the repository.
 
 You do not need to be an expert. You should be willing to learn, explain your reasoning and distinguish what you know from what you are still investigating.
 
