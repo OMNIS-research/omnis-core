@@ -95,7 +95,7 @@ GitHub is our initial collaborative workspace.
 
 - Repositories: Organised spaces for documentation, research and software.
 - Issues: Questions, research problems, proposals and tasks.
-- Discussions: Exchange of ideas and constructive criticism.
+- Public issues: Questions, research problems, proposals and constructive criticism. GitHub Discussions can be added if enabled later.
 - Pull requests: Proposed contributions that can be reviewed before integration.
 - Documentation: A record of methods, decisions, results and limitations.
 
@@ -113,7 +113,7 @@ Get Involved
 
 New here? Start with the [OMNIS onboarding guide](START_HERE.md). Review the [Community Code of Conduct](CODE_OF_CONDUCT.md) before participating.
 
-If you are interested in contributing, begin by exploring this repository and its foundational documents.
+If you are interested in contributing, begin with the [first contribution tasks](https://github.com/OMNIS-research/omnis-projects/issues/5), then explore the project issues and repository documentation.
 
 We encourage thoughtful questions, constructive criticism, well-defined proposals and meaningful contributions.
 
