@@ -111,6 +111,8 @@ Our credibility must emerge from the quality, transparency and verifiability of 
 
 Get Involved
 
+New here? Start with the [OMNIS onboarding guide](START_HERE.md). Review the [Community Code of Conduct](CODE_OF_CONDUCT.md) before participating.
+
 If you are interested in contributing, begin by exploring this repository and its foundational documents.
 
 We encourage thoughtful questions, constructive criticism, well-defined proposals and meaningful contributions.
