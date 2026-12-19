@@ -94,8 +94,7 @@ How Collaboration Works
 GitHub is our initial collaborative workspace.
 
 - Repositories: Organised spaces for documentation, research and software.
-- Issues: Questions, research problems, proposals and tasks.
-- Public issues: Questions, research problems, proposals and constructive criticism. GitHub Discussions can be added if enabled later.
+- Public GitHub issues: Questions, research problems, proposals, tasks and constructive criticism. GitHub Discussions can be added if enabled later.
 - Pull requests: Proposed contributions that can be reviewed before integration.
 - Documentation: A record of methods, decisions, results and limitations.
 
